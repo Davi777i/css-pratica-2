@@ -28,6 +28,7 @@ h3 {
 
 .metadados {
   font: italic 400 .875rem/1.4 Arial, sans-serif;
+  font-weight: 700;
 }
 
 .cabecalho {
@@ -74,6 +75,8 @@ nav a {
 
 .selo {
   display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .segunda {
@@ -97,3 +100,29 @@ h1 {
     0 1px 3px rgb(23 40 59 / 16%),
     0 8px 20px rgb(23 40 59 / 10%);
 }
+
+.cartao:first-child {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.amostra-titulo {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 1.HIERARQUIA */
+
+/* Deixa os metatados em negrito, sem alterar o tamanho, o estilo itálico ou a altura da linha. */
+
+/* 2.ETIQUETA */
+
+/* Transforme as palavras dos selos em letras maiúsculas e aumenta um pouquinho o espaço entre as letras. */
+
+/* 3.CARTÃO EM DESTAQUE */
+
+/* Destaque apenas o primeiro cartão com uma sombra discreta, diferenciando-o dos demais sem atrapalhar a leitura. */
+
+/* 4. DECISÃO JUSTIFICADA */
+
+/* Adiciona reticências ao título quando ele ultrapassar o espaço disponível evitando que o texto quebre. */
